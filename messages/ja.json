@@ -1,0 +1,75 @@
+{
+  "common": {
+    "appName": "Sun* Annual Awards",
+    "signIn": "ログイン",
+    "comingSoon": "Coming soon",
+    "detail": "詳細",
+    "copyright": "Copyright belongs to Sun* © 2025",
+    "nav": {
+      "aboutSaa": "About SAA 2025",
+      "awardsInfo": "Awards Information",
+      "kudos": "Sun* Kudos",
+      "generalStandards": "共通基準"
+    },
+    "account": {
+      "profile": "プロフィール",
+      "signOut": "ログアウト",
+      "adminDashboard": "管理ダッシュボード"
+    },
+    "placeholder": {
+      "title": "近日公開",
+      "body": "このページは現在準備中です。"
+    }
+  },
+  "login": {
+    "title": "ROOT FURTHER",
+    "description": "SAA 2025 とともに旅を始めましょう。ログインして探索しよう！",
+    "googleButton": "LOGIN With Google",
+    "error": {
+      "accessDenied": "Sun* アカウント（@sun-asterisk.com）のみログインできます。",
+      "default": "ログインに失敗しました。もう一度お試しください。"
+    }
+  },
+  "home": {
+    "countdown": { "days": "DAYS", "hours": "HOURS", "minutes": "MINUTES" },
+    "prelaunch": { "heading": "イベント開始まで" },
+    "event": {
+      "timeLabel": "時間:",
+      "time": "2025年12月26日",
+      "placeLabel": "会場:",
+      "place": "Au Co Art Center",
+      "livestream": "Sun* Family Facebook グループでライブ配信"
+    },
+    "cta": { "aboutAwards": "ABOUT AWARDS", "aboutKudos": "ABOUT KUDOS" },
+    "note": "単なる名前ではなく、「Root Further」はすべての Sunner が目指す精神です。あらゆる文脈を深く見つめ、絶え間なく創造し、かつて自ら定めた限界を超えて自分自身を広げていくこと。色彩理論になぞらえれば、赤・黄・青のわずか三原色から、一人ひとりの無限の創造力がほぼ無限の色を生み出せるように、それぞれの色合いが突破と無限の創造を象徴します。",
+    "rootFurther": {
+      "p1": "AI 時代の激しい変化と高まり続ける顧客の期待に直面し、Sun* は能力の多様化を戦略として選びました。自らの分野で精鋭となるだけでなく、すべての Sunner が「problem-solver」となる、より高い目標を目指します。",
+      "p2": "多様な能力、柔軟な成長力、そして AI 時代に突き抜けるために深く掘り下げる精神に着想を得て、「Root Further」が Sun* Annual Awards 2025 の公式テーマに選ばれました。",
+      "p3": "表面的な意味を超えて、「Root Further」は私たちがさらに遠くへ伸び、より強く根を張り、深い「地層」に触れながら存在し続け、立ち上がり、価値創造への燃えるような情熱を育む旅です。大地へ深く根を張り続け、あらゆる「堆積層」を貫いて最も本質的なものを吸収する根のように、Sun* の人々も時代と市場の試練から養分を「吸収」し、日々自らを刷新し、能力を広げ、まったく新しく複雑で予測しがたい、しかし無限の可能性と機会を秘めた AI 時代という「地層」に力強く「根を張って」います。",
+      "quote": "A tree with deep roots fears no storm",
+      "quoteAttr": "（英語のことわざ）",
+      "p4": "嵐の前では、十分に強い根を持つ木だけが立ち続けられます。多様な能力に自信を持ち、創造し挑戦を受け入れ、変化を使いこなす個人から成る組織は、変動の中でも揺るがず、あらゆる優位を活かし時代の試練を克服します。組織発展の新章の名であるだけでなく、「Root Further」は、自分自身を信じ、深く掘り下げ、あらゆる可能性を開き、限界を打ち破り、最も多才で卓越した自分になる勇気を、私たち一人ひとりに与える励ましでもあります。AI 時代において、多様な能力と時代の力の活用こそが存続の前提条件だからです。",
+      "p5": "現代の技術と市場の「地中」深くに、どれほど多くの神秘的な「地層」が隠れているか、誰にも分かりません。ただ、「Root Further」が根づいた精神となったとき、私たちは恐れることなく、前進の旅路に現れるどんな未知の領域にもむしろ心躍らせるでしょう。なぜなら、その果てしない領域の中にこそ、数えきれない奇跡と飛躍の機会が待っていると、私たちはいつも信じているからです。"
+    },
+    "awards": {
+      "caption": "Sun* annual awards 2025",
+      "title": "アワードシステム",
+      "subtitle": "各部門は最も優れた TOP の人々に授与されます。",
+      "topTalent": { "title": "Top Talent", "desc": "あらゆる面で卓越した個人を称えます" },
+      "topProject": { "title": "Top Project", "desc": "顕著な成果と収益を上げた優れたプロジェクトを称えます" },
+      "topProjectLeader": { "title": "Top Project Leader", "desc": "プロジェクトを牽引する刺激的なリーダーを称えます" },
+      "bestManager": { "title": "Best Manager", "desc": "チームをうまく導く有能なマネージャーを称えます" },
+      "signatureCreator": { "title": "Signature 2025 - Creator", "desc": "今年の創造的な象徴を生み出した個人を称えます" },
+      "mvp": { "title": "MVP (Most Valuable Person)", "desc": "今年最も価値ある貢献をした個人を称えます" }
+    },
+    "kudos": {
+      "label": "感謝を伝える活動",
+      "title": "Sun* Kudos",
+      "desc": "同僚を認め感謝する活動 — 2025年11月に初めて実施され、Sunner が運営の発表するシステム上で同僚への感謝や称賛を共有することを奨励します。",
+      "noteTitle": "SAA 2025 の新しいポイント",
+      "note": "同僚を認め感謝する活動が、すべての Sunner を対象に初めて実施されます。2025年11月に展開され、Sun* の人々が運営の発表するシステム上で同僚への感謝や称賛を共有することを奨励します。これは Heads 評議会が受賞者を選定する際の参考材料となります。"
+    },
+    "tabs": { "saa": "SAA 2025", "awards": "Awards", "kudos": "Kudos", "profile": "Profile" },
+    "widget": { "menuTitle": "クイックアクション" }
+  }
+}

@@ -1,26 +1,121 @@
 @import "tailwindcss";
 
+/* SAA 2025 brand palette — derived from the MoMorph designs (dark navy + gold). */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* SAA 2025 design tokens (Figma: Details/*). */
+  --background: #00101a;
+  --surface: #131a2b;
+  --foreground: #ffffff;
+  --muted: #a8aec0;
+  --brand: #ffea9e;          /* Details/text-primary-1 */
+  --brand-strong: #ffe07e;
+  --ink: #00101a;            /* Details/text-primary-2 (text on gold) */
+  --gold-border: #998c5f;    /* Details/border */
+  --divider: #2e3940;        /* Details/divider */
+  --border: rgba(255, 255, 255, 0.12);
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-strong: var(--brand-strong);
+  --color-border: var(--border);
+  --font-sans: var(--font-montserrat);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Decorative root/key-visual backdrop approximating the brand artwork
+   (vivid orange/teal/magenta ribbon flow over deep navy, with fine root
+   striations). Real exported artwork can be dropped into public/ later. */
+.saa-keyvisual {
+  position: relative;
+  background-color: #07090f;
+  background-image:
+    radial-gradient(80% 70% at 88% 12%, rgba(247, 165, 64, 0.85), transparent 60%),
+    radial-gradient(55% 55% at 96% 40%, rgba(233, 86, 41, 0.7), transparent 60%),
+    radial-gradient(70% 70% at 90% 78%, rgba(196, 58, 122, 0.55), transparent 62%),
+    radial-gradient(75% 80% at 18% 88%, rgba(31, 142, 122, 0.5), transparent 60%),
+    radial-gradient(80% 80% at 60% 105%, rgba(79, 70, 229, 0.45), transparent 60%),
+    linear-gradient(155deg, #070a12 0%, #0a1020 55%, #090b14 100%);
+}
+/* Fine "root line" striations sweeping across the artwork. */
+.saa-keyvisual::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    62deg,
+    rgba(0, 0, 0, 0.22) 0px,
+    rgba(0, 0, 0, 0.22) 1px,
+    transparent 1px,
+    transparent 9px
+  );
+  -webkit-mask-image: radial-gradient(80% 90% at 80% 40%, #000 30%, transparent 75%);
+  mask-image: radial-gradient(80% 90% at 80% 40%, #000 30%, transparent 75%);
+  opacity: 0.7;
+}
+/* Left-side scrim so overlaid text stays legible over the bright art. */
+.saa-keyvisual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(95deg, rgba(7, 9, 15, 0.92) 18%, rgba(7, 9, 15, 0.35) 55%, transparent 78%);
+}
+.saa-keyvisual > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Glowing gold award orb (award card thumbnail). */
+.saa-orb {
+  background:
+    radial-gradient(circle at 50% 42%, rgba(255, 233, 168, 0.28), transparent 58%),
+    radial-gradient(circle at 50% 50%, #14203a 0, #0c1322 62%, #0a0f1c 100%);
+  background-color: #0c1322;
+  box-shadow:
+    inset 0 0 38px rgba(242, 207, 99, 0.22),
+    inset 0 0 0 1px rgba(242, 207, 99, 0.45);
+}
+
+/* 2-line clamp for award card descriptions. */
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Hide scrollbar on the horizontal award rail while keeping it scrollable. */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Countdown digit cell (Figma Time-Number): frosted gold-bordered tile. */
+.lcd-cell {
+  position: relative;
+  border-radius: 8px;
+  border: 0.5px solid var(--brand);
+  background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.06));
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+/* Gold glow used on award orbs and the floating button (Figma Gold/Shadow). */
+.gold-glow {
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25), 0 0 6px 0 #fae287;
 }

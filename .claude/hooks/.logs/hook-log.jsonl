@@ -1,0 +1,754 @@
+{"ts":"2026-06-27T07:38:52.227Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:38:56.099Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:38:56.113Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:10.950Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:10.960Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:10.974Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:10.971Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:21.642Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:21.645Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:23.122Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:23.140Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:23.176Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:23.184Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":18,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:29.682Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:33.370Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:37.505Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:37.606Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:41.947Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/pl-desktop.png\""}
+{"ts":"2026-06-27T07:39:41.964Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:42.322Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:55.427Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:39:58.288Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:00.105Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:03.636Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:07.038Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:07.066Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/prelaunch/page.tsx\""}
+{"ts":"2026-06-27T07:40:08.210Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:08.215Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:08.222Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:08.303Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:08.320Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:08.336Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:08.387Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:12.891Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:18.571Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:22.429Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/pl-desktop2.png\""}
+{"ts":"2026-06-27T07:40:22.477Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":26,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:40:22.926Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:00.494Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:00.502Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/home/keyvisual.webp\""}
+{"ts":"2026-06-27T07:41:01.281Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:04.634Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/home/home-header.tsx\""}
+{"ts":"2026-06-27T07:41:04.646Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:05.167Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:05.353Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/placeholder-page.tsx\""}
+{"ts":"2026-06-27T07:41:05.396Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:05.957Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/home/icons.tsx\""}
+{"ts":"2026-06-27T07:41:05.976Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":24,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:06.126Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:06.450Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:26.364Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:26.373Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:26.373Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/board-section-header.tsx\""}
+{"ts":"2026-06-27T07:41:27.460Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:27.508Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:27.536Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":16,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:27.660Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:27.689Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:28.001Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":18,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:28.095Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/prelaunch/page.tsx\""}
+{"ts":"2026-06-27T07:41:28.439Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"fetched","dur":1024,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:28.488Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"fetched","dur":823,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.449Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.468Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.526Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":18,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.579Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.584Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.635Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:29.728Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:35.627Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:39.898Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:44.857Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/pl-desktop3.png\""}
+{"ts":"2026-06-27T07:41:44.869Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:41:45.220Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:13.009Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:13.015Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/prelaunch/page.tsx\""}
+{"ts":"2026-06-27T07:42:14.407Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.433Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.435Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.447Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.561Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.604Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.622Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.754Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:14.813Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/kudos-action-bar.tsx\""}
+{"ts":"2026-06-27T07:42:14.820Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":44,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.098Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":13,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.124Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.117Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.160Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.305Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.340Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:16.357Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:19.557Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:24.900Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:27.511Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:27.535Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/kudos-keyvisual.tsx\""}
+{"ts":"2026-06-27T07:42:27.589Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":48,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.503Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.603Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":13,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.657Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.671Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.674Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.657Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:28.672Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:29.576Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/pl-desktop4.png\""}
+{"ts":"2026-06-27T07:42:29.684Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":34,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:30.207Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:38.869Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:43.320Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:44.357Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:44.650Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:46.088Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:48.523Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:48.522Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/pl-mobile.png\""}
+{"ts":"2026-06-27T07:42:48.911Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:52.083Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":10,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:52.088Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:55.121Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:55.143Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:55.156Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:55.206Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:58.902Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:42:58.926Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:43:00.997Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:01.006Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/highlight.png\""}
+{"ts":"2026-06-27T07:43:02.419Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":43,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:02.450Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:02.492Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/all-kudos.png\""}
+{"ts":"2026-06-27T07:43:03.850Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:34.115Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:34.123Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:34.149Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:34.184Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:50.375Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:50.396Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:50.399Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/docs/features/prelaunch.md\""}
+{"ts":"2026-06-27T07:43:51.336Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:51.342Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:51.352Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":10,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:51.383Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:51.423Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:51.442Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:43:51.424Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:00.721Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:00.723Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/docs/project-changelog.md\""}
+{"ts":"2026-06-27T07:44:01.602Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:01.610Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:01.633Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:01.663Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:01.681Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:01.691Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":14,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:01.706Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:07.996Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:44:08.010Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:19.837Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:19.827Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:19.960Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:20.076Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:29.952Z","hook":"telemetry","event":"Stop","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:57.198Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:44:57.597Z","hook":"subagent-init","event":"SubagentStart","tool":"","target":"implementer","note":"context-injected","dur":447,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:03.351Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:03.354Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/.claude/projects/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14ed74a7/tool-results/mcp-claude_ai_Figma-get_design_context-1782545890043.txt\""}
+{"ts":"2026-06-27T07:45:04.356Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:04.358Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:04.374Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:04.392Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":17,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:09.616Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/.claude/projects/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/tool-results\""}
+{"ts":"2026-06-27T07:45:09.617Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:10.908Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/highlight.png\""}
+{"ts":"2026-06-27T07:45:10.933Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:11.271Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:16.913Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/.claude/projects/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7\""}
+{"ts":"2026-06-27T07:45:16.924Z","hook":"privacy-block","event":"PreToolUse","tool":"Glob","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:17.312Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:22.338Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/.claude/projects/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/tool-results/mcp-claude_ai_Figma-get_design_context-1782545890043.txt\""}
+{"ts":"2026-06-27T07:45:22.348Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:23.257Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:23.268Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:23.284Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:23.323Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":10,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:26.129Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/highlight-code.txt\""}
+{"ts":"2026-06-27T07:45:26.163Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":20,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:26.976Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:29.029Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:29.385Z","hook":"subagent-init","event":"SubagentStart","tool":"","target":"implementer","note":"context-injected","dur":410,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:32.665Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:32.670Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/highlight-code.txt\""}
+{"ts":"2026-06-27T07:45:33.412Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:34.889Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:34.898Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/.claude/projects/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/tool-results/mcp-claude_ai_Figma-get_design_context-1782546003393.txt\""}
+{"ts":"2026-06-27T07:45:36.493Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:36.532Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:36.543Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:36.606Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":15,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:38.110Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/home/icons.tsx\""}
+{"ts":"2026-06-27T07:45:38.331Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":32,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:39.211Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:45:39.213Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":18,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:39.691Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:41.381Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:41.437Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":23,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:41.444Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:41.454Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:42.285Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/all-kudos-code.txt\""}
+{"ts":"2026-06-27T07:45:42.303Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":40,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:42.844Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":15,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:42.868Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/all-kudos.png\""}
+{"ts":"2026-06-27T07:45:44.030Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:44.305Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:46.212Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:45:46.214Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:47.512Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:47.531Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:47.628Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":26,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:47.652Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:48.639Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/globals.css\""}
+{"ts":"2026-06-27T07:45:48.647Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:51.290Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:51.314Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:51.335Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:51.424Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:51.473Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":90,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:51.486Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/all-kudos-code.txt\""}
+{"ts":"2026-06-27T07:45:52.352Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:54.141Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/globals.css\""}
+{"ts":"2026-06-27T07:45:54.158Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:54.495Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:56.925Z","hook":"privacy-block","event":"PreToolUse","tool":"Glob","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:56.941Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:45:57.817Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":10,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:57.885Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:45:59.779Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:59.910Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:59.936Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:45:59.981Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":67,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:00.519Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:00.549Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:01.100Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:03.136Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:03.199Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:03.228Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":55,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:03.350Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:05.237Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:06.334Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":91,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:06.362Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":79,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:06.356Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/board-section-header.tsx\""}
+{"ts":"2026-06-27T07:46:06.403Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:06.878Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public\""}
+{"ts":"2026-06-27T07:46:07.079Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":42,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:07.130Z","hook":"subagent-init","event":"SubagentStart","tool":"","target":"implementer","note":"context-injected","dur":1928,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:08.815Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":32,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:10.742Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:10.749Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:10.791Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:10.975Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":20,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:12.710Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/scratchpad/spotlight.png\""}
+{"ts":"2026-06-27T07:46:12.832Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":99,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:13.111Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:13.151Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":43,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:13.249Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/board-section-header.tsx\""}
+{"ts":"2026-06-27T07:46:13.449Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":92,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:13.673Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public\""}
+{"ts":"2026-06-27T07:46:13.769Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":67,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:14.511Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:14.872Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":30,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:16.980Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:16.989Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:17.021Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:17.065Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":21,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:17.544Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:17.576Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:17.599Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:17.633Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:19.619Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/home/icons.tsx\""}
+{"ts":"2026-06-27T07:46:19.649Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":23,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:20.156Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:20.173Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:20.422Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:21.076Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":16,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:21.094Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:46:23.289Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:23.305Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:23.356Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:23.815Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":75,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:23.944Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:24.032Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":36,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:25.153Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:25.191Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:25.198Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:27.077Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:27.079Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:27.078Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:27.105Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:27.946Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:27.960Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:30.161Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:30.257Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":27,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:30.837Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"fetched","dur":682,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:30.865Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"fetched","dur":680,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:31.446Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:31.451Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:33.491Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:33.693Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":113,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:33.991Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:34.035Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:34.072Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:34.074Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:34.952Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":22,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:34.965Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:46:37.861Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:37.868Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:37.887Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:37.902Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:39.160Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:46:39.585Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":91,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:40.100Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:40.164Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":70,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:40.618Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:40.659Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:40.663Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:40.674Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:43.207Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:43.214Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:43.296Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":34,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:43.309Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:45.034Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:45.105Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":33,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:45.095Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:45.457Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":22,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:45.499Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:45.594Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:46.606Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":41,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:46.647Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:46:50.221Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:50.322Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:50.340Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":23,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:50.930Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:52.679Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:52.794Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:53.427Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":9,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:53.591Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:54.425Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:54.593Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":87,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:55.008Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/kudos/page.tsx\""}
+{"ts":"2026-06-27T07:46:55.260Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":78,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:55.396Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:57.464Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":158,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:46:57.578Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:46:59.722Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:00.162Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:00.384Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":56,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:01.214Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":48,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:01.260Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:01.287Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:01.308Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:01.416Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":112,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:02.381Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:47:02.733Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":123,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:03.146Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:47:05.614Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:05.666Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:05.715Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:06.214Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:07.931Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:08.061Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":104,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:08.029Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":13,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:08.120Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:09.185Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:09.194Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:09.232Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:09.251Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":14,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:12.365Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":34,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:12.379Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:47:14.200Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/next.config.ts\""}
+{"ts":"2026-06-27T07:47:14.240Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":43,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:14.894Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/globals.css\""}
+{"ts":"2026-06-27T07:47:14.897Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":44,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:16.020Z","hook":"telemetry","event":"Stop","tool":"","target":"","note":"","dur":21,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:16.519Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":21,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:17.332Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":21,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:17.879Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:17.892Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":5,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:17.884Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":19,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:17.984Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:20.060Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:20.109Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":17,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:20.112Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:20.107Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:21.078Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":10,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:21.107Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:47:22.148Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":18,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:22.191Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:47:24.206Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":21,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:24.295Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:24.476Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:24.493Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":34,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:25.247Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:25.270Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":10,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:25.296Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:25.268Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:28.381Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:28.386Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/app/globals.css\""}
+{"ts":"2026-06-27T07:47:28.700Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:29.432Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:29.439Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:47:31.171Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:31.188Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":30,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:31.189Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:31.229Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:34.450Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/board-section-header.tsx\""}
+{"ts":"2026-06-27T07:47:34.454Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:47:34.755Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:09.004Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:09.004Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/kudo-post.tsx\""}
+{"ts":"2026-06-27T07:48:09.004Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":1,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:09.861Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:09.963Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:10.015Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":7,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:10.021Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:10.035Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:10.043Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":13,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:09.999Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:10.807Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:10.851Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudo-card.tsx\""}
+{"ts":"2026-06-27T07:48:10.891Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":22,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.693Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.694Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.806Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.832Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.850Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.853Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:11.874Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:19.077Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/spotlight-board.tsx\""}
+{"ts":"2026-06-27T07:48:19.082Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:19.089Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.392Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.407Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.426Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.410Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.450Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":19,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.504Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:20.542Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:27.050Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:48:27.051Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:32.993Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:33.008Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:33.019Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:33.024Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:34.230Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:34.245Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/kudos-stats-panel.tsx\""}
+{"ts":"2026-06-27T07:48:34.260Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:35.596Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"reminder-injected","dur":24,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:35.661Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:35.857Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:36.035Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:36.069Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":21,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:36.089Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:36.090Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:37.019Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/tsconfig.json\""}
+{"ts":"2026-06-27T07:48:37.143Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":67,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:37.797Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:43.401Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos\""}
+{"ts":"2026-06-27T07:48:43.410Z","hook":"privacy-block","event":"PreToolUse","tool":"Grep","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:43.823Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:49.310Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/spotlight-board.tsx\""}
+{"ts":"2026-06-27T07:48:49.315Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.340Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.359Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.344Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.383Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.395Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":14,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.453Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:50.456Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:48:53.611Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:48:53.633Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:00.205Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:00.397Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":136,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:00.451Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/all-kudos.tsx\""}
+{"ts":"2026-06-27T07:49:02.047Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:02.693Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:49:02.744Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":72,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:04.199Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":77,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:04.561Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:04.689Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:04.887Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:04.933Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":5,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:05.399Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":68,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:06.825Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:07.211Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":35,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:07.529Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:07.815Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:07.823Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":10,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:07.905Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:07.928Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:08.217Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:12.109Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:49:12.127Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":19,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:12.221Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:49:12.272Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":41,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:23.868Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:23.902Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:23.926Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:24.334Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:24.971Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:25.052Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":26,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:25.098Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:25.209Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:26.393Z","hook":"telemetry","event":"UserPromptSubmit","tool":"","target":"","note":"","dur":0,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:26.890Z","hook":"dev-rules-reminder","event":"UserPromptSubmit","tool":"","target":"","note":"context-injected","dur":548,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:27.025Z","hook":"usage-quota-cache-refresh","event":"UserPromptSubmit","tool":"","target":"","note":"fetched","dur":684,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:28.857Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:49:28.864Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:30.654Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/tsconfig.json\""}
+{"ts":"2026-06-27T07:49:30.707Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":30,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:32.691Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:32.706Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:32.769Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:32.818Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":45,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:35.427Z","hook":"telemetry","event":"Stop","tool":"","target":"","note":"","dur":17,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:37.791Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/home\""}
+{"ts":"2026-06-27T07:49:37.812Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":29,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:40.216Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":9,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:40.231Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:40.281Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:40.460Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:41.195Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:41.198Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:41.228Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:41.197Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:43.580Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/tsconfig.json\""}
+{"ts":"2026-06-27T07:49:43.604Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:45.407Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:45.415Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:45.504Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":27,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:45.607Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:46.075Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/all-kudos.tsx\""}
+{"ts":"2026-06-27T07:49:46.078Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":13,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:47.618Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:47.621Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:47.654Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:47.715Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":39,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:50.010Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:50.021Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src\""}
+{"ts":"2026-06-27T07:49:51.324Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:51.328Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:51.363Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:51.417Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":23,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:55.423Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudo-card.tsx\""}
+{"ts":"2026-06-27T07:49:55.423Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.461Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":15,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.571Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.595Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":12,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.684Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.744Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.797Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:56.830Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:49:57.836Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:49:57.966Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":44,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.101Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.269Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.283Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":55,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.311Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.414Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.437Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:00.591Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":27,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:03.868Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:50:03.875Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:04.664Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:04.672Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/rank-badge.tsx\""}
+{"ts":"2026-06-27T07:50:04.664Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":16,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:06.663Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:06.857Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:06.964Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:06.963Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":17,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:07.035Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:07.147Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:07.260Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:14.379Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:14.389Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:14.409Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:14.453Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":19,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:19.022Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudo-card.tsx\""}
+{"ts":"2026-06-27T07:50:19.045Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":21,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:19.963Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:19.983Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:19.992Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:20.005Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:23.972Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:50:23.981Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:24.319Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:30.680Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/kudo-post.tsx\""}
+{"ts":"2026-06-27T07:50:30.685Z","hook":"descriptive-name","event":"PreToolUse","tool":"Write","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:30.686Z","hook":"privacy-block","event":"PreToolUse","tool":"Write","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.670Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.686Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.720Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Write","target":"","note":"tracked-edit","dur":15,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.693Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.765Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Write","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.693Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Write","target":"","note":"non-plan-file","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:31.812Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:37.205Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:37.216Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/all-kudos.tsx\""}
+{"ts":"2026-06-27T07:50:38.063Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:38.062Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:38.075Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:38.091Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:38.529Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:38.533Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:50:45.705Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:45.711Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:45.733Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:45.712Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:46.804Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:46.843Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:50:48.880Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:48.887Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:49.021Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":57,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:49.076Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:49.120Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:49.265Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":18,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:49.268Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":8,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:51.057Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:51.075Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/public/kudos\""}
+{"ts":"2026-06-27T07:50:52.796Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:52.798Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:52.823Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:52.891Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:57.112Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:50:57.121Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.385Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.524Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.528Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":33,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.576Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.581Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.634Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:50:58.629Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:07.705Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:51:07.710Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.634Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.636Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":13,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.649Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.671Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.685Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.741Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:08.788Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:10.800Z","hook":"dev-rules-reminder","event":"UserPromptSubmit","tool":"","target":"","note":"recently-injected","dur":18,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:10.813Z","hook":"telemetry","event":"UserPromptSubmit","tool":"","target":"","note":"","dur":0,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:11.411Z","hook":"usage-quota-cache-refresh","event":"UserPromptSubmit","tool":"","target":"","note":"fetched","dur":634,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:12.212Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudo-card.tsx\""}
+{"ts":"2026-06-27T07:51:12.223Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:13.152Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:13.162Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:13.188Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:13.225Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":20,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:15.659Z","hook":"telemetry","event":"Stop","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:16.457Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app\""}
+{"ts":"2026-06-27T07:51:16.549Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":64,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:25.653Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:25.652Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:25.659Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:25.703Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:29.482Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/highlight-kudos.tsx\""}
+{"ts":"2026-06-27T07:51:29.536Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":26,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:29.879Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:54.435Z","hook":"usage-quota-cache-refresh","event":"UserPromptSubmit","tool":"","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:54.460Z","hook":"dev-rules-reminder","event":"UserPromptSubmit","tool":"","target":"","note":"recently-injected","dur":25,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:51:54.493Z","hook":"telemetry","event":"UserPromptSubmit","tool":"","target":"","note":"","dur":0,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:08.720Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:08.730Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:13.495Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:13.509Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:13.514Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:13.514Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:18.439Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":8,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:18.451Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:25.606Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:25.614Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:25.615Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:25.673Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":25,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:26.624Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos\""}
+{"ts":"2026-06-27T07:52:26.646Z","hook":"privacy-block","event":"PreToolUse","tool":"Grep","target":"","note":"","dur":17,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:27.536Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:33.595Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/spotlight-board.tsx\""}
+{"ts":"2026-06-27T07:52:33.595Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:33.994Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":14,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:40.306Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/src/components/kudos/spotlight-board.tsx\""}
+{"ts":"2026-06-27T07:52:40.309Z","hook":"privacy-block","event":"PreToolUse","tool":"Edit","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.117Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.124Z","hook":"post-edit-simplify-reminder","event":"PostToolUse","tool":"Edit","target":"","note":"tracked-edit","dur":32,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.179Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":26,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.224Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.262Z","hook":"guardrail-realtime","event":"PostToolUse","tool":"","target":"","note":"disabled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.365Z","hook":"plan-format-kanban","event":"PostToolUse","tool":"Edit","target":"","note":"non-plan-file","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:42.458Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Edit","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:48.091Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":15,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:52:48.204Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":60,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:17.160Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:17.187Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:17.212Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":13,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:17.237Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:22.456Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":6,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:22.478Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:24.008Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:24.027Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":4,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:24.131Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":27,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:24.144Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:25.499Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:31.669Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:31.667Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:36.843Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:36.843Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:36.843Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:36.870Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:42.952Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:42.968Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:43.763Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:43.768Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:43.763Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:43.768Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:48.239Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":16,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:48.254Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/tasks/be0ufgxtr.output\""}
+{"ts":"2026-06-27T07:53:55.979Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:55.979Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:55.979Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:53:56.054Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:02.330Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/DANGPH~1.LOC/AppData/Local/Temp/claude/C--Users-dang-phuoc-loc-Desktop-my-app/043a1458-aef7-4fac-97be-5e0d14de74a7/tasks/be0ufgxtr.output\""}
+{"ts":"2026-06-27T07:54:02.343Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":31,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:03.608Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:03.627Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":1,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:03.615Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:03.704Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:45.136Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:51.691Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:56.680Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:54:57.076Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:07.060Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":3,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:07.953Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":9,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:07.956Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":11,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:24.983Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:24.996Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":3,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:25.004Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"throttled","dur":2,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:25.051Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":20,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:37.080Z","hook":"privacy-block","event":"PreToolUse","tool":"Read","target":"","note":"","dur":12,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:55:37.086Z","hook":"scout-block","event":"PreToolUse","tool":"","target":"","note":"","dur":0,"status":"crash","exit":0,"error":"path should be a `path.relative()`d string, but got \"C:/Users/dang.phuoc.loc/Desktop/my-app/kudos-full.png\""}
+{"ts":"2026-06-27T07:55:37.832Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":2,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:56:22.880Z","hook":"privacy-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":5,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T07:56:22.884Z","hook":"scout-block","event":"PreToolUse","tool":"Bash","target":"","note":"","dur":7,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T08:00:46.371Z","hook":"task-completed-handler","event":"TaskCompleted","tool":"","target":"","note":"missing-team-name","dur":0,"status":"skip","exit":0,"error":""}
+{"ts":"2026-06-27T08:00:46.429Z","hook":"telemetry","event":"PostToolUse","tool":"","target":"","note":"","dur":23,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T08:00:46.951Z","hook":"usage-quota-cache-refresh","event":"PostToolUse","tool":"Bash","target":"","note":"fetched","dur":603,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T08:00:47.062Z","hook":"usage-context-awareness","event":"PostToolUse","tool":"Bash","target":"","note":"fetched","dur":706,"status":"ok","exit":0,"error":""}
+{"ts":"2026-06-27T08:01:18.920Z","hook":"telemetry","event":"Stop","tool":"","target":"","note":"","dur":4,"status":"ok","exit":0,"error":""}

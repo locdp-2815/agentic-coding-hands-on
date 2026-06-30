@@ -1,5 +1,16 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Environment setup
+
+Copy `.env.example` to `.env.local` and fill in the values:
+
+1. **`AUTH_SECRET`** — generate with `npx auth secret` (or `openssl rand -base64 32`).
+2. **Google OAuth** — in [Google Cloud Console](https://console.cloud.google.com/) → APIs & Services → Credentials, create an **OAuth client ID** (Web application). Add the authorized redirect URI `http://localhost:3000/api/auth/callback/google`. Put the client ID/secret in `AUTH_GOOGLE_ID` / `AUTH_GOOGLE_SECRET`. Sign-in is restricted to `@sun-asterisk.com` accounts.
+3. **`ADMIN_EMAILS`** — comma-separated emails that get the admin role (shows "Admin Dashboard"). Optional.
+4. **`NEXT_PUBLIC_EVENT_DATETIME`** — ISO-8601 target for the homepage countdown.
+
+> Never commit real secrets. `.env.local` is gitignored; only `.env.example` is tracked.
+
 ## Getting Started
 
 First, run the development server:
